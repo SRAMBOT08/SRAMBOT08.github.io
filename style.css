@@ -145,7 +145,7 @@ img {
 }
 
 .nav-links .btn-primary {
-    color: var(--bg-color);
+    color: var(--bg-color) !important;
 }
 
 .hamburger {
